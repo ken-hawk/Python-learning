@@ -1,2 +1,2 @@
 # python-learning
-My Python learning and practice repository.
+Python Learning and Practice.
